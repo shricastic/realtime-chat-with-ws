@@ -1,0 +1,17 @@
+{
+  "name": "realtime-chat-with-ws",
+  "version": "1.0.0",
+  "description": "realtime chat with websockets",
+  "license": "ISC",
+  "author": "shricastic",
+  "type": "module",
+  "main": "index.ts",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev": "node index.ts"
+  },
+  "dependencies": {
+    "@types/ws": "^8.18.1",
+    "ws": "^8.18.3"
+  }
+}
